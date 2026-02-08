@@ -1,6 +1,8 @@
 import { useTranslations } from 'next-intl';
-
+import projects from '@/data/projects.json';
+import { ShowcaseCard } from '@/components/showcase-card';
 import ContactSection from '@/components/contact-section';
+import { Badge } from '@/components/ui/badge';
 
 export default function Home() {
   const t = useTranslations('Index');
@@ -15,7 +17,7 @@ export default function Home() {
         <div className='absolute bottom-10 -right-20 w-72 h-72 bg-teal-500/20 rounded-full blur-[120px]' />
 
         <div className='relative space-y-6 max-w-4xl mx-auto'>
-          <h1 className='text-5xl md:text-7xl font-extrabold tracking-tight bg-gradient-to-br from-purple-400 to-teal-400 bg-clip-text text-transparent pb-2'>
+          <h1 className='text-5xl md:text-7xl font-extrabold tracking-tight bg-linear-to-br from-purple-400 to-teal-400 bg-clip-text text-transparent pb-2'>
             qConcept
           </h1>
           <h2 className='text-3xl md:text-5xl font-bold'>{t('title')}</h2>
@@ -29,6 +31,27 @@ export default function Home() {
             <button className='px-8 py-4 border border-border bg-background/50 backdrop-blur-md hover:bg-accent rounded-full font-semibold transition-all'>
               {t('downloadCv')}
             </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Projects Showcase */}
+      <section className='py-24 px-4'>
+        <div className='max-w-6xl mx-auto'>
+          <div className='flex flex-col md:flex-row justify-between items-end mb-16 gap-6'>
+            <div className='space-y-4'>
+              <Badge className='bg-purple-500/10 text-purple-500 border-purple-500/20 px-4 py-1'>
+                Portfolio
+              </Badge>
+              <h2 className='text-4xl md:text-5xl font-bold tracking-tight'>
+                {t('Projects.title')}
+              </h2>
+            </div>
+          </div>
+          <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
+            {projects.map((project) => (
+              <ShowcaseCard key={project.id} project={project} />
+            ))}
           </div>
         </div>
       </section>

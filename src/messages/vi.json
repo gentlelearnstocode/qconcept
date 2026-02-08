@@ -3,7 +3,27 @@
     "title": "Sáng Tạo Kỹ Thuật Số Vượt Thời Đại",
     "description": "Dịch vụ web cao cấp từ thiết kế đến triển khai.",
     "getStarted": "Bắt Đầu",
-    "downloadCv": "Tải CV"
+    "downloadCv": "Tải CV",
+    "Projects": {
+      "title": "Dự Án Tiêu Biểu",
+      "viewProject": "Xem Dự Án",
+      "qconcept": {
+        "title": "Portfolio qConcept",
+        "description": "Trang web giới thiệu dịch vụ kỹ thuật số cao cấp."
+      },
+      "nexas": {
+        "title": "Nền Tảng Nexas AI",
+        "description": "Nền tảng SaaS tích hợp GPT-4 cho tự động hóa doanh nghiệp."
+      },
+      "vogue": {
+        "title": "Vogue E-commerce",
+        "description": "Cửa hàng thời trang cao cấp với kiến trúc headless commerce."
+      },
+      "lumina": {
+        "title": "Lumina UI Kit",
+        "description": "Hệ thống thiết kế Figma toàn diện cho phát triển sản phẩm nhanh."
+      }
+    }
   },
   "Services": {
     "title": "Dịch Vụ Của Chúng Tôi",
@@ -29,6 +49,18 @@
     "formTitle": "Gửi tin nhắn cho chúng tôi",
     "social": "Theo dõi",
     "phone": "Điện thoại",
-    "address": "Địa chỉ"
+    "address": "Địa chỉ",
+    "name": "Tên",
+    "email": "Email",
+    "subject": "Tiêu đề",
+    "message": "Tin nhắn",
+    "placeholderName": "Nguyễn Văn A",
+    "placeholderEmail": "a@example.com",
+    "placeholderSubject": "Yêu cầu dự án",
+    "placeholderMessage": "Hãy cho chúng tôi biết về dự án của bạn...",
+    "send": "Gửi tin nhắn",
+    "sending": "Đang gửi...",
+    "success": "Gửi tin nhắn thành công!",
+    "error": "Gửi tin nhắn thất bại."
   }
 }

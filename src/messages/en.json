@@ -3,7 +3,27 @@
     "title": "Future-Proof Digital Craft",
     "description": "Premium web services from design to deployment.",
     "getStarted": "Get Started",
-    "downloadCv": "Download CV"
+    "downloadCv": "Download CV",
+    "Projects": {
+      "title": "Featured Projects",
+      "viewProject": "View Project",
+      "qconcept": {
+        "title": "qConcept Portfolio",
+        "description": "High-end agency portfolio for showcasing elite digital services."
+      },
+      "nexas": {
+        "title": "Nexas AI Platform",
+        "description": "SaaS platform integrating advanced GPT-4 capabilities for enterprise automation."
+      },
+      "vogue": {
+        "title": "Vogue E-commerce",
+        "description": "Modern high-fashion store with headless commerce architecture."
+      },
+      "lumina": {
+        "title": "Lumina UI Kit",
+        "description": "Comprehensive Figma design system for rapid product development."
+      }
+    }
   },
   "Services": {
     "title": "Our Services",
@@ -29,6 +49,18 @@
     "formTitle": "Send us a message",
     "social": "Follow us",
     "phone": "Phone",
-    "address": "Address"
+    "address": "Address",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "placeholderName": "John Doe",
+    "placeholderEmail": "john@example.com",
+    "placeholderSubject": "Project Inquiry",
+    "placeholderMessage": "Tell us about your project...",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message."
   }
 }

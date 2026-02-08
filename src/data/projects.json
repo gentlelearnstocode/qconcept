@@ -1,0 +1,38 @@
+[
+  {
+    "id": "qconcept-portfolio",
+    "titleKey": "Index.Projects.qconcept.title",
+    "descriptionKey": "Index.Projects.qconcept.description",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop",
+    "tags": ["Next.js", "Bun", "Resend", "next-intl"],
+    "link": "/",
+    "category": "Web"
+  },
+  {
+    "id": "nexas-ai",
+    "titleKey": "Index.Projects.nexas.title",
+    "descriptionKey": "Index.Projects.nexas.description",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2532&auto=format&fit=crop",
+    "tags": ["OpenAI", "React", "Vector DB"],
+    "link": "#",
+    "category": "AI"
+  },
+  {
+    "id": "vogue-ecommerce",
+    "titleKey": "Index.Projects.vogue.title",
+    "descriptionKey": "Index.Projects.vogue.description",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2670&auto=format&fit=crop",
+    "tags": ["Shopify", "Tailwind", "Full-stack"],
+    "link": "#",
+    "category": "Web"
+  },
+  {
+    "id": "lumina-kit",
+    "titleKey": "Index.Projects.lumina.title",
+    "descriptionKey": "Index.Projects.lumina.description",
+    "image": "https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=2564&auto=format&fit=crop",
+    "tags": ["Figma", "UI/UX", "System"],
+    "link": "#",
+    "category": "Design"
+  }
+]
