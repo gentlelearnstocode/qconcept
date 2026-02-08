@@ -1,0 +1,34 @@
+{
+  "Index": {
+    "title": "Sáng Tạo Kỹ Thuật Số Vượt Thời Đại",
+    "description": "Dịch vụ web cao cấp từ thiết kế đến triển khai.",
+    "getStarted": "Bắt Đầu",
+    "downloadCv": "Tải CV"
+  },
+  "Services": {
+    "title": "Dịch Vụ Của Chúng Tôi",
+    "design": {
+      "title": "Thiết Kế",
+      "description": "Thiết kế chuyên nghiệp từ Figma đến UI chất lượng cao."
+    },
+    "development": {
+      "title": "Phát Triển",
+      "description": "Ứng dụng web full-stack hiệu năng cao."
+    },
+    "ai": {
+      "title": "Tích Hợp AI",
+      "description": "Tính năng thông minh và tự động hóa cho doanh nghiệp."
+    },
+    "hosting": {
+      "title": "Hosting & Bảo Trì",
+      "description": "Triển khai an toàn và hỗ trợ kỹ thuật liên tục."
+    }
+  },
+  "Contact": {
+    "title": "Liên Hệ",
+    "formTitle": "Gửi tin nhắn cho chúng tôi",
+    "social": "Theo dõi",
+    "phone": "Điện thoại",
+    "address": "Địa chỉ"
+  }
+}

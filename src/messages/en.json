@@ -1,0 +1,34 @@
+{
+  "Index": {
+    "title": "Future-Proof Digital Craft",
+    "description": "Premium web services from design to deployment.",
+    "getStarted": "Get Started",
+    "downloadCv": "Download CV"
+  },
+  "Services": {
+    "title": "Our Services",
+    "design": {
+      "title": "Design",
+      "description": "Corporate and bespoke design from Figma to high-fidelity UI."
+    },
+    "development": {
+      "title": "Development",
+      "description": "High-performance full-stack web applications."
+    },
+    "ai": {
+      "title": "AI Integration",
+      "description": "Intelligent features and automation for your business."
+    },
+    "hosting": {
+      "title": "Hosting & Maintenance",
+      "description": "Secure, managed deployment and ongoing support."
+    }
+  },
+  "Contact": {
+    "title": "Get in Touch",
+    "formTitle": "Send us a message",
+    "social": "Follow us",
+    "phone": "Phone",
+    "address": "Address"
+  }
+}
