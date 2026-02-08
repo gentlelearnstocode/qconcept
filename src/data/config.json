@@ -1,0 +1,16 @@
+{
+  "site": {
+    "title": "qConcept",
+    "version": "v2.0",
+    "email": "dkq99er@gmail.com",
+    "url": "https://qconcept.vercel.app"
+  },
+  "contact": {
+    "phone": "+84 77 922 8121",
+    "address": "District 2, Ho Chi Minh City, VN",
+    "social": {
+      "facebook": "https://www.facebook.com/kien.quoc.948",
+      "linkedin": "https://www.linkedin.com/in/kien-quoc-dao-248403192"
+    }
+  }
+}

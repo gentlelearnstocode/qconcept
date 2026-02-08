@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id='ringGradient' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' stop-color='#a855f7' />
+      <stop offset='100%' stop-color='#22d3ee' />
+    </linearGradient>
+  </defs>
+  <!-- Ring -->
+  <circle
+    cx='50'
+    cy='50'
+    r='40'
+    fill='none'
+    stroke='url(#ringGradient)'
+    stroke-width='6'
+    stroke-dasharray='10 30'
+    stroke-linecap='round'
+  />
+  <!-- Q Path -->
+  <path
+    d='M50 30 C35 30 25 40 25 55 C25 70 35 80 50 80 C60 80 70 75 75 60 L75 85'
+    fill='none'
+    stroke='#ffffff'
+    stroke-width='8'
+    stroke-linecap='round'
+    stroke-linejoin='round'
+  />
+  <!-- Dot -->
+  <circle
+    cx='75'
+    cy='45'
+    r='6'
+    fill='#22d3ee'
+  />
+</svg>

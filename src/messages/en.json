@@ -1,66 +1,77 @@
 {
   "Index": {
-    "title": "Future-Proof Digital Craft",
-    "description": "Premium web services from design to deployment.",
-    "getStarted": "Get Started",
-    "downloadCv": "Download CV",
+    "title": "Building Digital Products That Scale",
+    "description": "We design and build high-quality digital experiences for forward-thinking brands",
+    "getStarted": "Start Project",
+    "viewWork": "View Work",
+    "contactButton": "Contact",
     "Projects": {
-      "title": "Featured Projects",
-      "viewProject": "View Project",
-      "qconcept": {
-        "title": "qConcept Portfolio",
-        "description": "High-end agency portfolio for showcasing elite digital services."
+      "title": "Selected Work",
+      "viewProject": "View Case Study",
+      "thienan": {
+        "title": "Thiên Ấn Furniture",
+        "description": "Furniture website with modern design and animations."
+      },
+      "thienan-dashboard": {
+        "title": "Thiên Ấn Furniture Dashboard",
+        "description": "A powerful command center for managing products, real-time analytics, and storefront customization."
       },
       "nexas": {
-        "title": "Nexas AI Platform",
-        "description": "SaaS platform integrating advanced GPT-4 capabilities for enterprise automation."
+        "title": "Nexas AI",
+        "description": "Enterprise SaaS platform integrating GPT-4 for business automation."
       },
-      "vogue": {
-        "title": "Vogue E-commerce",
-        "description": "Modern high-fashion store with headless commerce architecture."
-      },
-      "lumina": {
-        "title": "Lumina UI Kit",
-        "description": "Comprehensive Figma design system for rapid product development."
+      "thienan-ui": {
+        "title": "Thiên Ấn UI",
+        "description": "A comprehensive design system for Thiên Ấn Furniture e-commerce platform."
       }
     }
   },
   "Services": {
-    "title": "Our Services",
+    "title": "Services",
     "design": {
-      "title": "Design",
-      "description": "Corporate and bespoke design from Figma to high-fidelity UI."
+      "title": "Product Design",
+      "description": "UI/UX design focused on clarity, usability, and aesthetics."
     },
     "development": {
       "title": "Development",
-      "description": "High-performance full-stack web applications."
+      "description": "Scalable web applications built with modern technologies."
     },
     "ai": {
-      "title": "AI Integration",
-      "description": "Intelligent features and automation for your business."
+      "title": "AI Solutions",
+      "description": "Integration of intelligent features to optimize business workflows."
     },
     "hosting": {
-      "title": "Hosting & Maintenance",
-      "description": "Secure, managed deployment and ongoing support."
+      "title": "Infrastructure",
+      "description": "Reliable cloud deployment and maintenance on AWS/Vercel."
+    }
+  },
+  "About": {
+    "title": "About",
+    "mission": "Our Mission",
+    "description": "qConcept partners with clients to build exceptional digital products. We combine technical expertise with design precision to deliver results that matter.",
+    "stats": {
+      "projects": "Projects Delivered",
+      "clients": "Happy Clients",
+      "experience": "Years Experience"
     }
   },
   "Contact": {
-    "title": "Get in Touch",
-    "formTitle": "Send us a message",
-    "social": "Follow us",
+    "title": "Contact Us",
+    "formTitle": "Let's work together",
+    "social": "Socials",
     "phone": "Phone",
     "address": "Address",
     "name": "Name",
     "email": "Email",
     "subject": "Subject",
     "message": "Message",
-    "placeholderName": "John Doe",
-    "placeholderEmail": "john@example.com",
+    "placeholderName": "Your Name",
+    "placeholderEmail": "email@example.com",
     "placeholderSubject": "Project Inquiry",
     "placeholderMessage": "Tell us about your project...",
     "send": "Send Message",
     "sending": "Sending...",
-    "success": "Message sent successfully!",
-    "error": "Failed to send message."
+    "success": "Message sent successfully.",
+    "error": "Failed to send message. Please try again."
   }
 }

@@ -1,12 +1,30 @@
 [
   {
-    "id": "qconcept-portfolio",
-    "titleKey": "Index.Projects.qconcept.title",
-    "descriptionKey": "Index.Projects.qconcept.description",
-    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop",
-    "tags": ["Next.js", "Bun", "Resend", "next-intl"],
-    "link": "/",
+    "id": "thienan-furniture",
+    "titleKey": "Index.Projects.thienan.title",
+    "descriptionKey": "Index.Projects.thienan.description",
+    "image": "/thienan-site.png",
+    "tags": ["Next.js", "PostgreSQL", "Vercel"],
+    "link": "https://thienan-furniture.vercel.app/",
     "category": "Web"
+  },
+  {
+    "id": "thienan-furniture-dashboard",
+    "titleKey": "Index.Projects.thienan-dashboard.title",
+    "descriptionKey": "Index.Projects.thienan-dashboard.description",
+    "image": "/thienan-dashboard.png",
+    "tags": ["Shadcn/UI", "PostgreSQL", "Vercel"],
+    "link": "https://thienanfurniture-admin.vercel.app/",
+    "category": "Web"
+  },
+  {
+    "id": "thienan-ui",
+    "titleKey": "Index.Projects.thienan-ui.title",
+    "descriptionKey": "Index.Projects.thienan-ui.description",
+    "image": "/thienan-ui.png",
+    "tags": ["Figma", "UI/UX", "System"],
+    "link": "#",
+    "category": "Design"
   },
   {
     "id": "nexas-ai",
@@ -16,23 +34,5 @@
     "tags": ["OpenAI", "React", "Vector DB"],
     "link": "#",
     "category": "AI"
-  },
-  {
-    "id": "vogue-ecommerce",
-    "titleKey": "Index.Projects.vogue.title",
-    "descriptionKey": "Index.Projects.vogue.description",
-    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2670&auto=format&fit=crop",
-    "tags": ["Shopify", "Tailwind", "Full-stack"],
-    "link": "#",
-    "category": "Web"
-  },
-  {
-    "id": "lumina-kit",
-    "titleKey": "Index.Projects.lumina.title",
-    "descriptionKey": "Index.Projects.lumina.description",
-    "image": "https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=2564&auto=format&fit=crop",
-    "tags": ["Figma", "UI/UX", "System"],
-    "link": "#",
-    "category": "Design"
   }
 ]

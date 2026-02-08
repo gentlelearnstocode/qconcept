@@ -1,66 +1,77 @@
 {
   "Index": {
-    "title": "Sáng Tạo Kỹ Thuật Số Vượt Thời Đại",
-    "description": "Dịch vụ web cao cấp từ thiết kế đến triển khai.",
+    "title": "Kiến Tạo Sản Phẩm Số",
+    "description": "Thiết kế và phát triển các trải nghiệm kỹ thuật số chất lượng cao cho doanh nghiệp.",
     "getStarted": "Bắt Đầu",
-    "downloadCv": "Tải CV",
+    "viewWork": "Xem Dự Án",
+    "contactButton": "Liên Hệ",
     "Projects": {
       "title": "Dự Án Tiêu Biểu",
-      "viewProject": "Xem Dự Án",
-      "qconcept": {
-        "title": "Portfolio qConcept",
-        "description": "Trang web giới thiệu dịch vụ kỹ thuật số cao cấp."
+      "viewProject": "Xem Chi Tiết",
+      "thienan": {
+        "title": "Thiên Ấn Furniture",
+        "description": "Website giới thiệu sản phẩm nội thất với thiết kế hiện đại."
+      },
+      "thienan-dashboard": {
+        "title": "Thiên Ấn Furniture Dashboard",
+        "description": "Trung tâm điều hành mạnh mẽ giúp quản lý sản phẩm, theo dõi chỉ số và tùy biến cửa hàng."
       },
       "nexas": {
-        "title": "Nền Tảng Nexas AI",
-        "description": "Nền tảng SaaS tích hợp GPT-4 cho tự động hóa doanh nghiệp."
+        "title": "Nexas AI",
+        "description": "Nền tảng SaaS doanh nghiệp tích hợp GPT-4 để tự động hóa."
       },
-      "vogue": {
-        "title": "Vogue E-commerce",
-        "description": "Cửa hàng thời trang cao cấp với kiến trúc headless commerce."
-      },
-      "lumina": {
-        "title": "Lumina UI Kit",
-        "description": "Hệ thống thiết kế Figma toàn diện cho phát triển sản phẩm nhanh."
+      "thienan-ui": {
+        "title": "Thiên Ấn UI",
+        "description": "Hệ thống thiết kế toàn diện cho nền tảng thương mại điện tử Thiên An."
       }
     }
   },
   "Services": {
-    "title": "Dịch Vụ Của Chúng Tôi",
+    "title": "Dịch Vụ",
     "design": {
-      "title": "Thiết Kế",
-      "description": "Thiết kế chuyên nghiệp từ Figma đến UI chất lượng cao."
+      "title": "Thiết Kế Sản Phẩm",
+      "description": "Thiết kế UI/UX tập trung vào trải nghiệm người dùng và thẩm mỹ."
     },
     "development": {
-      "title": "Phát Triển",
-      "description": "Ứng dụng web full-stack hiệu năng cao."
+      "title": "Phát Triển Phần Mềm",
+      "description": "Xây dựng ứng dụng web hiện đại, bảo mật và dễ mở rộng."
     },
     "ai": {
-      "title": "Tích Hợp AI",
-      "description": "Tính năng thông minh và tự động hóa cho doanh nghiệp."
+      "title": "Giải Pháp AI",
+      "description": "Tích hợp trí tuệ nhân tạo để tối ưu hóa quy trình vận hành."
     },
     "hosting": {
-      "title": "Hosting & Bảo Trì",
-      "description": "Triển khai an toàn và hỗ trợ kỹ thuật liên tục."
+      "title": "Hạ Tầng",
+      "description": "Triển khai và vận hành hệ thống ổn định trên nền tảng đám mây."
+    }
+  },
+  "About": {
+    "title": "Giới Thiệu",
+    "mission": "Sứ Mệnh",
+    "description": "qConcept đồng hành cùng khách hàng xây dựng những sản phẩm số xuất sắc. Chúng tôi kết hợp chuyên môn kỹ thuật với tư duy thiết kế để mang lại giá trị thực tế.",
+    "stats": {
+      "projects": "Dự án hoàn thành",
+      "clients": "Khách hàng",
+      "experience": "Năm kinh nghiệm"
     }
   },
   "Contact": {
     "title": "Liên Hệ",
-    "formTitle": "Gửi tin nhắn cho chúng tôi",
-    "social": "Theo dõi",
+    "formTitle": "Let's work together",
+    "social": "Mạng xã hội",
     "phone": "Điện thoại",
     "address": "Địa chỉ",
-    "name": "Tên",
+    "name": "Họ tên",
     "email": "Email",
     "subject": "Tiêu đề",
     "message": "Tin nhắn",
-    "placeholderName": "Nguyễn Văn A",
-    "placeholderEmail": "a@example.com",
+    "placeholderName": "Tên của bạn",
+    "placeholderEmail": "email@example.com",
     "placeholderSubject": "Yêu cầu dự án",
-    "placeholderMessage": "Hãy cho chúng tôi biết về dự án của bạn...",
+    "placeholderMessage": "Mô tả dự án của bạn...",
     "send": "Gửi tin nhắn",
     "sending": "Đang gửi...",
-    "success": "Gửi tin nhắn thành công!",
-    "error": "Gửi tin nhắn thất bại."
+    "success": "Tin nhắn đã được gửi thành công.",
+    "error": "Gửi thất bại. Vui lòng thử lại sau."
   }
 }
